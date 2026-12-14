@@ -1,0 +1,121 @@
+=== DATASET PROFILE ===
+Rows: 180,519
+Columns: 53
+Duplicate rows: 0
+Memory usage: 299.94 MB
+
+=== COLUMN TYPES ===
+Type                              object
+Days for shipping (real)           int64
+Days for shipment (scheduled)      int64
+Benefit per order                float64
+Sales per customer               float64
+Delivery Status                   object
+Late_delivery_risk                 int64
+Category Id                        int64
+Category Name                     object
+Customer City                     object
+Customer Country                  object
+Customer Email                    object
+Customer Fname                    object
+Customer Id                        int64
+Customer Lname                    object
+Customer Password                 object
+Customer Segment                  object
+Customer State                    object
+Customer Street                   object
+Customer Zipcode                 float64
+Department Id                      int64
+Department Name                   object
+Latitude                         float64
+Longitude                        float64
+Market                            object
+Order City                        object
+Order Country                     object
+Order Customer Id                  int64
+order date (DateOrders)           object
+Order Id                           int64
+Order Item Cardprod Id             int64
+Order Item Discount              float64
+Order Item Discount Rate         float64
+Order Item Id                      int64
+Order Item Product Price         float64
+Order Item Profit Ratio          float64
+Order Item Quantity                int64
+Sales                            float64
+Order Item Total                 float64
+Order Profit Per Order           float64
+Order Region                      object
+Order State                       object
+Order Status                      object
+Order Zipcode                    float64
+Product Card Id                    int64
+Product Category Id                int64
+Product Description              float64
+Product Image                     object
+Product Name                      object
+Product Price                    float64
+Product Status                     int64
+shipping date (DateOrders)        object
+Shipping Mode                     object
+
+=== MISSING VALUES ===
+Product Description    180519
+Order Zipcode          155679
+Customer Lname              8
+Customer Zipcode            3
+
+=== DISTINCT VALUES ===
+Type                                  4
+Days for shipping (real)              7
+Days for shipment (scheduled)         4
+Benefit per order                 21998
+Sales per customer                 2927
+Delivery Status                       4
+Late_delivery_risk                    2
+Category Id                          51
+Category Name                        50
+Customer City                       563
+Customer Country                      2
+Customer Email                        1
+Customer Fname                      782
+Customer Id                       20652
+Customer Lname                     1109
+Customer Password                     1
+Customer Segment                      3
+Customer State                       46
+Customer Street                    7458
+Customer Zipcode                    995
+Department Id                        11
+Department Name                      11
+Latitude                          11250
+Longitude                          4487
+Market                                5
+Order City                         3597
+Order Country                       164
+Order Customer Id                 20652
+order date (DateOrders)           65752
+Order Id                          65752
+Order Item Cardprod Id              118
+Order Item Discount                1017
+Order Item Discount Rate             18
+Order Item Id                    180519
+Order Item Product Price             75
+Order Item Profit Ratio             162
+Order Item Quantity                   5
+Sales                               193
+Order Item Total                   2927
+Order Profit Per Order            21998
+Order Region                         23
+Order State                        1089
+Order Status                          9
+Order Zipcode                       609
+Product Card Id                     118
+Product Category Id                  51
+Product Description                   0
+Product Image                       118
+Product Name                        118
+Product Price                        75
+Product Status                        1
+shipping date (DateOrders)        63701
+Shipping Mode                         4
