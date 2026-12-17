@@ -25,10 +25,6 @@ dbt_packages/
 target/
 logs/
 
-# Airflow
-airflow/logs/
-airflow/airflow.db
-
 # IDE
 .vscode/
 .idea/
@@ -39,3 +35,9 @@ Thumbs.db
 
 # Temporary files
 *.log
+
+# Airflow
+airflow/.env
+airflow/logs/
+airflow/config/
+airflow/plugins/
