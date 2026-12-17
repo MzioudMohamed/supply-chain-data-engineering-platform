@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_dataco_order_items
+    description: "Vue de préparation des lignes de commande DataCo."
+
+    columns:
+      - name: order_item_id
+        description: "Identifiant unique d'une ligne de commande."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: order_id
+        description: "Identifiant de la commande."
+        data_tests:
+          - not_null

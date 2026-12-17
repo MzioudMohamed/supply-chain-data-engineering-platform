@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: dataco
+    description: "Données nettoyées provenant de la couche Silver Databricks."
+    database: workspace
+    schema: supply_chain_silver
+
+    tables:
+      - name: dataco_order_items
+        description: "Données DataCo au grain d'une ligne de commande."
