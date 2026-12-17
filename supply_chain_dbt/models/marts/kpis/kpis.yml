@@ -1,0 +1,31 @@
+
+version: 2
+
+models:
+  - name: kpi_delivery_performance
+    description: >
+      Indicateurs globaux de performance des livraisons.
+      Les livraisons annulées sont exclues des taux de ponctualité
+      et du calcul du délai moyen.
+
+  - name: kpi_order_performance
+    description: >
+      Indicateurs globaux de performance des commandes.
+      Les commandes sont comptabilisées une seule fois,
+      indépendamment du nombre de lignes de commande.
+
+  - name: kpi_sales_performance
+    description: >
+      Indicateurs commerciaux calculés sur les commandes
+      terminées ou clôturées : chiffre d'affaires, profit,
+      marge et valeur moyenne d'une commande.
+
+  - name: kpi_product_performance
+    description: >
+      Analyse des ventes et de la rentabilité estimée par produit,
+      avec classement selon le chiffre d'affaires et le profit estimé.
+
+  - name: kpi_shipping_performance
+    description: >
+      Comparaison des performances des modes de livraison :
+      volumes, annulations, retards et ponctualité.

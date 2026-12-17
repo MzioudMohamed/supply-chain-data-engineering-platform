@@ -1,0 +1,55 @@
+
+version: 2
+
+models:
+  - name: dim_date
+    columns:
+      - name: date_key
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_product
+    columns:
+      - name: product_card_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_shipping_mode
+    columns:
+      - name: shipping_mode
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_order_status
+    columns:
+      - name: order_status
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_market
+    columns:
+      - name: market
+        data_tests:
+          - not_null
+          - unique
+
+  - name: dim_customer_segment
+    columns:
+      - name: customer_segment
+        data_tests:
+          - not_null
+          - unique
+
+  - name: fct_order_items
+    columns:
+      - name: order_item_id
+        data_tests:
+          - not_null
+          - unique
+      - name: order_id
+        data_tests:
+          - not_null
