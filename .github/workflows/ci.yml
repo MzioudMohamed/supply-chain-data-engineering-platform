@@ -1,0 +1,52 @@
+
+name: CI - Supply Chain Data Platform
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dbt
+        run: |
+          python -m pip install --upgrade pip
+          pip install dbt-core==1.12.7 dbt-databricks==1.13.1
+
+      - name: Check Python syntax
+        run: python -m compileall -q src data_generation airflow/dags
+
+      - name: Configure dbt profile
+        env:
+          DATABRICKS_TOKEN: ci-placeholder-token
+        run: |
+          mkdir -p ~/.dbt
+          cat > ~/.dbt/profiles.yml <<'EOF'
+          supply_chain_dbt:
+            target: dev
+            outputs:
+              dev:
+                type: databricks
+                catalog: workspace
+                schema: supply_chain_gold
+                host: dbc-653f826c-354f.cloud.databricks.com
+                http_path: /sql/1.0/warehouses/5d067bd95e0e66b0
+                token: "{{ env_var('DATABRICKS_TOKEN') }}"
+                threads: 1
+          EOF
+
+      - name: Validate dbt project
+        working-directory: supply_chain_dbt
+        run: dbt parse
